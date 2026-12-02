@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "gps-denied-nav-lab: simulation study of GNSS-outage drift, landmark aiding and spoofing detection for a 2-D EKF"
+type: software
+authors:
+  - family-names: Yahaya
+    given-names: Yusuf Ndanusa
+version: 0.1.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/olamida/gps-denied-nav-lab"
