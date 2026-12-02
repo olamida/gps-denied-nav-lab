@@ -1,0 +1,11 @@
+estimator,mode,cusum_h,hours,alarms,alarms_per_hour,mean_pos_err
+ekf_gnss,gate,nan,20.0000,0,0.0000,0.7780
+ekf_gnss,gate+cusum,10.0000,20.0000,468,23.4000,1.0990
+ekf_gnss,gate+cusum,20.0000,20.0000,39,1.9500,0.8178
+ekf_gnss,gate+cusum,30.0000,20.0000,5,0.2500,0.7860
+ekf_gnss,gate+cusum,50.0000,20.0000,0,0.0000,0.7780
+ekf_lm,gate,nan,20.0000,0,0.0000,0.2350
+ekf_lm,gate+cusum,10.0000,20.0000,390,19.5000,0.2361
+ekf_lm,gate+cusum,20.0000,20.0000,17,0.8500,0.2350
+ekf_lm,gate+cusum,30.0000,20.0000,1,0.0500,0.2350
+ekf_lm,gate+cusum,50.0000,20.0000,0,0.0000,0.2350

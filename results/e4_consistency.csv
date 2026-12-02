@@ -1,0 +1,25 @@
+estimator,scenario,q_scale,window,quantity,dof,runs,anees,bound_lo,bound_hi,expected
+ekf_gnss,clean,1.0000,t 30-200 s,position (2 dof),2,60,2.3376,1.5262,2.5369,2.0000
+ekf_gnss,clean,1.0000,t 30-200 s,full state (8 dof),8,60,12.6278,7.0198,9.0433,8.0000
+ekf_gnss,clean,3.0000,t 30-200 s,position (2 dof),2,60,2.0232,1.5262,2.5369,2.0000
+ekf_gnss,clean,3.0000,t 30-200 s,full state (8 dof),8,60,7.4080,7.0198,9.0433,8.0000
+ekf_gnss,outage,1.0000,outage 60-120 s,position (2 dof),2,60,2.6109,1.5262,2.5369,2.0000
+ekf_gnss,outage,1.0000,outage 60-120 s,full state (8 dof),8,60,12.3148,7.0198,9.0433,8.0000
+ekf_gnss,outage,1.0000,recovery 120-200 s,position (2 dof),2,60,2.0367,1.5262,2.5369,2.0000
+ekf_gnss,outage,1.0000,recovery 120-200 s,full state (8 dof),8,60,11.5789,7.0198,9.0433,8.0000
+ekf_gnss,outage,3.0000,outage 60-120 s,position (2 dof),2,60,1.6814,1.5262,2.5369,2.0000
+ekf_gnss,outage,3.0000,outage 60-120 s,full state (8 dof),8,60,6.6017,7.0198,9.0433,8.0000
+ekf_gnss,outage,3.0000,recovery 120-200 s,position (2 dof),2,60,1.7995,1.5262,2.5369,2.0000
+ekf_gnss,outage,3.0000,recovery 120-200 s,full state (8 dof),8,60,6.8188,7.0198,9.0433,8.0000
+ekf_lm,clean,1.0000,t 30-200 s,position (2 dof),2,60,2.9589,1.5262,2.5369,2.0000
+ekf_lm,clean,1.0000,t 30-200 s,full state (8 dof),8,60,17.8216,7.0198,9.0433,8.0000
+ekf_lm,clean,3.0000,t 30-200 s,position (2 dof),2,60,2.0450,1.5262,2.5369,2.0000
+ekf_lm,clean,3.0000,t 30-200 s,full state (8 dof),8,60,8.1998,7.0198,9.0433,8.0000
+ekf_lm,outage,1.0000,outage 60-120 s,position (2 dof),2,60,2.9540,1.5262,2.5369,2.0000
+ekf_lm,outage,1.0000,outage 60-120 s,full state (8 dof),8,60,17.7012,7.0198,9.0433,8.0000
+ekf_lm,outage,1.0000,recovery 120-200 s,position (2 dof),2,60,3.2306,1.5262,2.5369,2.0000
+ekf_lm,outage,1.0000,recovery 120-200 s,full state (8 dof),8,60,18.6177,7.0198,9.0433,8.0000
+ekf_lm,outage,3.0000,outage 60-120 s,position (2 dof),2,60,2.0346,1.5262,2.5369,2.0000
+ekf_lm,outage,3.0000,outage 60-120 s,full state (8 dof),8,60,8.1759,7.0198,9.0433,8.0000
+ekf_lm,outage,3.0000,recovery 120-200 s,position (2 dof),2,60,2.1114,1.5262,2.5369,2.0000
+ekf_lm,outage,3.0000,recovery 120-200 s,full state (8 dof),8,60,8.3803,7.0198,9.0433,8.0000
